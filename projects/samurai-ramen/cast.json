@@ -1,0 +1,122 @@
+{
+  "kenji": {
+    "skin": "#eec29a",
+    "hair": {
+      "style": "spikyTop",
+      "color": "#6e3820"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "varsity",
+        "color": "#b85830",
+        "strip": "#f4e6f2",
+        "trim": "#182428"
+      },
+      "sleeves": {
+        "color": "#b85830",
+        "length": 1,
+        "cuff": "#f4e6f2"
+      },
+      "legs": {
+        "color": "#34322e",
+        "length": 1,
+        "shoes": "#241a14"
+      }
+    },
+    "scarf": "#7c3088"
+  },
+  "takeda": {
+    "skin": "#f2ceb0",
+    "hair": {
+      "style": "sidePart",
+      "color": "#8e241c"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "coat",
+        "color": "#26747c",
+        "trim": "#e6bc58"
+      },
+      "sleeves": {
+        "color": "#26747c",
+        "length": 1,
+        "cuff": "#e6bc58"
+      },
+      "legs": {
+        "color": "#262c3a",
+        "length": 1,
+        "shoes": "#18181e"
+      }
+    }
+  },
+  "hana": {
+    "skin": "#d49d74",
+    "hair": {
+      "style": "long",
+      "color": "#d4d8de"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "coat",
+        "color": "#3d5a80",
+        "trim": "#f4e6f2"
+      },
+      "sleeves": {
+        "color": "#3d5a80",
+        "length": 1,
+        "cuff": "#f4e6f2"
+      },
+      "legs": {
+        "color": "#283630",
+        "length": 1,
+        "shoes": "#2a1e16"
+      }
+    }
+  },
+  "sato": {
+    "skin": "#9c6642",
+    "hair": {
+      "style": "beanie",
+      "color": "#b88442"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "plain",
+        "color": "#7a2c7c"
+      },
+      "sleeves": {
+        "color": "#7a2c7c",
+        "length": 1
+      },
+      "legs": {
+        "color": "#34322e",
+        "length": 1,
+        "shoes": "#1a1e1a"
+      }
+    }
+  },
+  "yuki": {
+    "skin": "#eec29a",
+    "hair": {
+      "style": "curly",
+      "color": "#c8ccd4"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "stripes",
+        "color": "#5c7832",
+        "color2": "#f4e6f2",
+        "bands": 4
+      },
+      "sleeves": {
+        "color": "#5c7832",
+        "length": 0.7
+      },
+      "legs": {
+        "color": "#262c3a",
+        "length": 1,
+        "shoes": "#1c1614"
+      }
+    }
+  }
+}
